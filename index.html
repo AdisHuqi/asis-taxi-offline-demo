@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>ASIS TAXI · Offline demo</title>
+<link rel="stylesheet" href="demo.css">
+<header><strong>ASIS TAXI</strong><span>Offline demo</span></header>
+<main>
+<h1>Book a ride</h1>
+<p>Try a fictional journey from booking to drop-off.</p>
+<section aria-label="Route">
+<label for="pickup">Pickup</label><select id="pickup"></select>
+<label for="dropoff">Drop-off</label><select id="dropoff"></select>
+<p id="estimate"></p>
+</section>
+<section aria-label="Ride progress">
+<h2 id="status" aria-live="polite">Ready to book</h2>
+<button id="advance">Request demo ride</button>
+<button id="cancel" hidden>Cancel ride</button>
+</section>
+</main>
+<script src="demo.js"></script>
+</html>
